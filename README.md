@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Arjun Saji👋
 
-<!--
-**arjun-saji-p/arjun-saji-p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
 
-Here are some ideas to get you started:
+📚 Currently learning Python and DSA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development
+
+🚀 Preparing for Campus Placements
+
+## Skills
+
+- Python
+- C Programming
+- SQL
+- Data Structures
+- DBMS
+- Operating Systems
+- Computer Networks
